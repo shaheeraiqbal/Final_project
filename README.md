@@ -1,5 +1,4 @@
-Flipkart review sentiment analyser
--------------------------------------------------------
+
 
 # Flipkart Product Reviews Sentiment Analysis Pipeline
 
